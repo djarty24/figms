@@ -10,4 +10,4 @@ We present the design and analysis of the Fitness-based Iterative Grover Maze So
 
 ## Implementation
 
-Our algorithmic implementation can be found here: (https://github.com/BWSI-Quantum-Software-2025/maze-solving-algorithm)[https://github.com/BWSI-Quantum-Software-2025/maze-solving-algorithm]
+Our algorithmic implementation can be found here: [https://github.com/BWSI-Quantum-Software-2025/maze-solving-algorithm](https://github.com/BWSI-Quantum-Software-2025/maze-solving-algorithm)
